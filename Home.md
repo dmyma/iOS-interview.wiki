@@ -6,4 +6,35 @@
 
 **# Cocoa touch:**
 
+**# Memory Management:**
+
+**# Networking:**
+
+**# Code persistance(CoreData):**
+
+**# CoreAnimation, CoreGraphics:**
+
+**# Patterns:**
+
+**# Multithreading:**
+
+**# Algorithms:**
+
+**# Logical:**
+
+**# Code Puzzels:**
+
+**# Additional:**
+
+Podcasts:
+
+General:
+
+Swift
+
+Objective-C
+
+Code
+
+HomeWork
 
